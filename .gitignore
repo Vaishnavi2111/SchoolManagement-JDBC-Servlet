@@ -1,0 +1,28 @@
+# Eclipse specific files
+.classpath
+.project
+.settings/
+
+# Build directories
+bin/
+target/
+out/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment and credentials
+*.env
+*.properties
+
+# IDE-specific (VS Code, IntelliJ)
+.vscode/
+.idea/
+
+# Ignore PostgreSQL JAR (if stored locally)
+lib/postgresql-*.jar
